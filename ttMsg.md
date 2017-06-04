@@ -1,5 +1,5 @@
 # ttMsg system (WIP)
-This is actually the system this bot uses to display welcome/leave messages.
+This is actually the formatting this bot uses to display welcome/leave messages.
 
 # Documentation
 ## User related
