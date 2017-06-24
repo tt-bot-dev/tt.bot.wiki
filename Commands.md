@@ -1,3 +1,5 @@
+Note this isn't constantly updated.
+
 Command name | Arguments | Aliases | Category
 --- | --- | --- | ---
 ban | \<user> |  | Moderator
