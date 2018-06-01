@@ -15,3 +15,5 @@ This currently works with:
 ## Server related.
 - `{g.name}` - Returns the server name.<br>
 - `{g.id}` - Returns the server ID.
+- `{g.channels}` - (2.1.0) Channel count of the server.
+- `{g.members}` - (2.1.0) Member count of the server.
