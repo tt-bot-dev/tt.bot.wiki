@@ -7,11 +7,11 @@ This currently works with:
 - Tags (2.1.0)
 # Documentation
 ## User related
-`{u.mention}` - Mentions the user.<br>
-`{u.name}` - Returns the user's username.<br>
-`{u.discrim}` - Returns user's 4digit number.<br>
-`{u.id}` - Returns user's ID.
-`{u.tag}` - (2.1.0) A convenience shortcut for `{u.name}#{u.discrim}`.
+- `{u.mention}` - Mentions the user.<br>
+- `{u.name}` - Returns the user's username.<br>
+- `{u.discrim}` - Returns user's 4digit number.<br>
+- `{u.id}` - Returns user's ID.
+- `{u.tag}` - (2.1.0) A convenience shortcut for `{u.name}#{u.discrim}`.
 ## Server related.
-`{g.name}` - Returns the server name.<br>
-`{g.id}` - Returns the server ID.
+- `{g.name}` - Returns the server name.<br>
+- `{g.id}` - Returns the server ID.
