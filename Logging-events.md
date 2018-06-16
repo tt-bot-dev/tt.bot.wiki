@@ -1,4 +1,5 @@
 These might not be the most correct. You might want to look at `availableTypes` property at `/logging/index.js`.  
+The events should be separated with a semicolon (";")
 - `all` - Everything listed below.
 - `messageUpdate` - Message edits
 - `messageDelete` - Message deletions (cached messages)
