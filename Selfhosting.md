@@ -11,11 +11,11 @@ git clone https://github.com/tttie/tttie-bot # or just grab the zip here: https:
 
 First, you have to grab RethinkDB from [here](https://rethinkdb.com).  
 Second, open your terminal/command prompt. That's where the most will happen.
-Run this:  
+Run this (it may take a while if your connection is slow):  
 ```
 npm i
 ```
-If you get an error for some reason, you may have to get some dependencies required by node-gyp.  
+If you get an error for some reason, you may have to get git or some dependencies required by node-gyp.  
 The instructions to grab them are [here](https://github.com/nodejs/node-gyp#installation).  
 Rename exampleconfig.js to config.js and fill out the required values.  
 Third, run
