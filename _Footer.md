@@ -1,1 +1,1 @@
-Need help? Join our [Discord server](pGN5dMq)!
+Need help? Join our [Discord server](https://discord.gg/pGN5dMq)!
