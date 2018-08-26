@@ -1,7 +1,7 @@
 Selfhosting tt.bot is as easy as 1,2,3!  
 First, get the current source files:  
 ```
-git clone --recurse-submodules https://github.com/tttie/tttie-bot # or just grab the zip here: https://github.com/TTtie/TTtie-Bot/archive/master.zip
+git clone --recurse-submodules https://github.com/tt-bot-dev/tt.bot # or just grab the zip here: https://github.com/tt-bot-dev/tt.bot/archive/master.zip
 ```
 
 
